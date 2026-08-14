@@ -1,10 +1,12 @@
 const sopService = require('../services/sopService');
+const forecastIngestionService = require('../services/forecastIngestionService');
 
 exports.getDashboard = async (req, res) => {
   const skus = await sopService.getSkus();
   const forecasts = await sopService.getForecasts();
   const plans = await sopService.getSopPlans();
   const approvals = await sopService.getSopApprovals();
+  const summary = await sopService.getForecastSummary();
 
   res.status(200).json({
     success: true,
@@ -12,12 +14,14 @@ exports.getDashboard = async (req, res) => {
       planningCycle: '2026-W34 (Cycle 6)',
       currentPlanVersion: plans.data.length > 0 ? plans.data[0].version_number : 'SOP-2026-08-V1',
       metrics: {
-        totalSkus: skus.data.length,
+        totalSkus: skus.data.length || summary.data.skuCount,
         activeForecasts: forecasts.data.length,
+        totalForecastUnits: summary.data.totalForecastUnits,
         activePlans: plans.data.length,
         pendingApprovals: approvals.data.filter(a => a.overall_status === 'PENDING_APPROVAL').length
       },
-      demandStatus: forecasts.data.length > 0 ? 'Model 1 Forecast Ready' : 'Awaiting Model 1 Run',
+      modelMetrics: summary.data.modelInfo,
+      demandStatus: forecasts.data.length > 0 ? `Model 1 XGBoost Forecast Ready (${forecasts.data.length} records)` : 'Awaiting Model 1 Run',
       supplyStatus: plans.data.length > 0 ? 'Plan Generated' : 'Awaiting Model 2 Run',
       approvalStatus: approvals.data.length > 0 ? 'In Review' : 'No Active Approvals',
       activeExceptions: [],
@@ -28,7 +32,10 @@ exports.getDashboard = async (req, res) => {
 };
 
 exports.getForecasts = async (req, res) => {
-  const forecasts = await sopService.getForecasts();
+  const { skuId, dcId, week } = req.query;
+  const result = await sopService.getForecasts({ skuId, dcId, forecastWeek: week });
+  const metrics = forecastIngestionService.getModel1Metrics();
+
   res.status(200).json({
     success: true,
     contract: {
@@ -38,9 +45,45 @@ exports.getForecasts = async (req, res) => {
         'Model_Version', 'Generated_At'
       ]
     },
-    data: forecasts.data,
-    message: forecasts.data.length > 0 ? 'Loaded Model 1 forecasts' : 'No data available'
+    modelInfo: metrics,
+    count: result.count,
+    data: result.data,
+    message: result.message
   });
+};
+
+exports.getForecastSummary = async (req, res) => {
+  const summary = await sopService.getForecastSummary();
+  res.status(200).json(summary);
+};
+
+exports.getForecastById = async (req, res) => {
+  const { id } = req.params;
+  const result = await sopService.getForecastById(id);
+  if (!result.success) {
+    return res.status(404).json(result);
+  }
+  res.status(200).json(result);
+};
+
+exports.getForecastsBySku = async (req, res) => {
+  const { skuId } = req.params;
+  const result = await sopService.getForecastsBySku(skuId);
+  res.status(200).json(result);
+};
+
+exports.getForecastsByDc = async (req, res) => {
+  const { dcId } = req.params;
+  const result = await sopService.getForecastsByDc(dcId);
+  res.status(200).json(result);
+};
+
+exports.ingestForecasts = async (req, res) => {
+  const result = await forecastIngestionService.ingestModel1Forecasts();
+  if (!result.success) {
+    return res.status(500).json(result);
+  }
+  res.status(200).json(result);
 };
 
 exports.getDemandReview = async (req, res) => {

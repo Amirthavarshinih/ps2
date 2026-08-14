@@ -1,0 +1,85 @@
+SKU_ID,Style_Name,Category,Sub_Category,Fabric_Type,Color,Size,Season,Launch_Date,Base_Price,Status
+TSHIRT-101,T-Shirt Graphic Print 101,T-Shirts,Polo,Cotton Blend,Olive,XXL,Autumn-Winter,2023-09-25,429,Active
+TSHIRT-102,T-Shirt Polo 102,T-Shirts,Crew Neck,Cotton Blend,Navy,XXL,All-Season,2025-10-27,399,Discontinued
+TSHIRT-103,T-Shirt Polo 103,T-Shirts,V-Neck,Cotton Blend,Blue,XXL,Autumn-Winter,2023-10-16,889,Active
+TSHIRT-104,T-Shirt Graphic Print 104,T-Shirts,Crew Neck,Cotton Blend,Navy,XL,Autumn-Winter,2024-04-08,829,Active
+TSHIRT-105,T-Shirt Graphic Print 105,T-Shirts,Polo,Cotton Blend,Grey,S,All-Season,2026-05-18,409,Active
+TSHIRT-106,T-Shirt Graphic Print 106,T-Shirts,Polo,Cotton Blend,Beige,XL,Autumn-Winter,2024-01-22,589,Active
+TSHIRT-107,T-Shirt V-Neck 107,T-Shirts,V-Neck,Cotton Blend,Blue,M,Autumn-Winter,2023-12-25,789,Discontinued
+TSHIRT-108,T-Shirt Polo 108,T-Shirts,Polo,Cotton Blend,Olive,XL,Spring-Summer,2024-01-08,769,Active
+TSHIRT-109,T-Shirt V-Neck 109,T-Shirts,Polo,Cotton,Maroon,XXL,All-Season,2024-03-11,609,Active
+TSHIRT-110,T-Shirt Polo 110,T-Shirts,Polo,Cotton,Navy,S,Monsoon,2026-06-15,859,Active
+TSHIRT-111,T-Shirt Graphic Print 111,T-Shirts,Polo,Cotton,Olive,XL,Spring-Summer,2023-11-20,729,Active
+SHIRT-101,Shirt Linen Shirt 101,Shirts,Denim Shirt,Linen,Navy,S,Autumn-Winter,2026-06-29,1479,Active
+SHIRT-102,Shirt Casual 102,Shirts,Linen Shirt,Cotton,Maroon,M,Spring-Summer,2023-09-18,1369,Active
+SHIRT-103,Shirt Linen Shirt 103,Shirts,Casual,Linen,Red,XXL,Autumn-Winter,2024-01-29,869,Active
+SHIRT-104,Shirt Linen Shirt 104,Shirts,Casual,Linen,Pink,XXL,Spring-Summer,2023-10-16,1519,Active
+SHIRT-105,Shirt Casual 105,Shirts,Linen Shirt,Cotton,Pink,XL,Autumn-Winter,2026-07-13,999,Active
+SHIRT-106,Shirt Formal 106,Shirts,Linen Shirt,Cotton,Navy,L,Autumn-Winter,2023-11-13,1649,Active
+SHIRT-107,Shirt Linen Shirt 107,Shirts,Formal,Cotton,Grey,S,Spring-Summer,2024-02-05,1029,Active
+SHIRT-108,Shirt Formal 108,Shirts,Formal,Cotton,Olive,S,Spring-Summer,2026-01-05,849,Active
+SHIRT-109,Shirt Formal 109,Shirts,Linen Shirt,Cotton,White,XXL,Autumn-Winter,2025-12-08,1329,Active
+SHIRT-110,Shirt Denim Shirt 110,Shirts,Formal,Cotton,Blue,XXL,Autumn-Winter,2024-02-12,1529,End_of_Season
+SHIRT-111,Shirt Linen Shirt 111,Shirts,Denim Shirt,Cotton,Blue,XXL,All-Season,2023-08-21,809,Active
+DRESS-101,Dresse Wrap 101,Dresses,Maxi,Viscose,Grey,S,Monsoon,2023-12-25,2709,Active
+DRESS-102,Dresse Maxi 102,Dresses,Maxi,Rayon,Beige,M,Spring-Summer,2023-10-30,2969,Active
+DRESS-103,Dresse A-Line 103,Dresses,Wrap,Polyester,Red,XXL,All-Season,2023-08-28,2459,End_of_Season
+DRESS-104,Dresse Wrap 104,Dresses,A-Line,Rayon,Olive,S,Autumn-Winter,2024-03-04,2609,Active
+DRESS-105,Dresse Bodycon 105,Dresses,Maxi,Rayon,Maroon,L,All-Season,2023-12-25,2069,Active
+DRESS-106,Dresse Maxi 106,Dresses,Maxi,Polyester,Grey,S,Autumn-Winter,2024-03-04,2729,Active
+DRESS-107,Dresse Wrap 107,Dresses,Wrap,Viscose,Navy,XXL,Autumn-Winter,2026-01-12,2629,Active
+DRESS-108,Dresse Bodycon 108,Dresses,Wrap,Polyester,Red,XL,Monsoon,2023-08-28,2579,Active
+DRESS-109,Dresse Wrap 109,Dresses,Bodycon,Rayon,Red,L,Monsoon,2025-12-29,1969,Discontinued
+DRESS-110,Dresse Wrap 110,Dresses,Bodycon,Polyester,Grey,XXL,Autumn-Winter,2026-06-29,1499,Active
+DRESS-111,Dresse A-Line 111,Dresses,A-Line,Rayon,Navy,M,Autumn-Winter,2026-07-06,1659,Active
+JEANS-101,Jean Slim Fit 101,Jeans,Bootcut,Denim,Olive,S,Spring-Summer,2025-10-20,1649,End_of_Season
+JEANS-102,Jean Straight Fit 102,Jeans,Skinny,Denim,Maroon,XXL,Spring-Summer,2023-08-21,2259,Active
+JEANS-103,Jean Straight Fit 103,Jeans,Straight Fit,Denim,Navy,XL,Autumn-Winter,2023-11-27,1689,Active
+JEANS-104,Jean Slim Fit 104,Jeans,Slim Fit,Denim,Blue,M,All-Season,2024-03-18,1659,Active
+JEANS-105,Jean Slim Fit 105,Jeans,Skinny,Denim,Olive,XXL,Spring-Summer,2025-10-20,1399,Active
+JEANS-106,Jean Straight Fit 106,Jeans,Bootcut,Denim,Navy,XL,Spring-Summer,2025-09-29,1689,End_of_Season
+JEANS-107,Jean Bootcut 107,Jeans,Slim Fit,Denim,Pink,M,Spring-Summer,2026-02-09,1809,Active
+JEANS-108,Jean Straight Fit 108,Jeans,Skinny,Denim,Pink,S,Autumn-Winter,2023-11-06,2089,Active
+JEANS-109,Jean Slim Fit 109,Jeans,Straight Fit,Denim,Beige,XXL,Autumn-Winter,2024-02-05,1979,Active
+JEANS-110,Jean Slim Fit 110,Jeans,Skinny,Denim,Red,S,Spring-Summer,2026-06-15,1869,Active
+JEANS-111,Jean Slim Fit 111,Jeans,Skinny,Denim,Beige,XL,Spring-Summer,2023-11-20,1359,Discontinued
+JACKET-201,Jacket Denim Jacket 201,Jackets,Parka,Nylon,Pink,M,All-Season,2023-12-04,3709,End_of_Season
+JACKET-202,Jacket Windcheater 202,Jackets,Bomber,Wool,Black,XL,Autumn-Winter,2026-02-02,3689,Active
+JACKET-203,Jacket Bomber 203,Jackets,Bomber,Polyester,Navy,L,All-Season,2023-09-11,3629,Active
+JACKET-204,Jacket Bomber 204,Jackets,Denim Jacket,Nylon,White,XXL,Spring-Summer,2024-01-01,3639,Active
+JACKET-205,Jacket Denim Jacket 205,Jackets,Bomber,Wool,White,L,Spring-Summer,2024-02-12,4189,Active
+JACKET-206,Jacket Bomber 206,Jackets,Denim Jacket,Polyester,Grey,M,Autumn-Winter,2023-08-28,4479,Active
+JACKET-207,Jacket Bomber 207,Jackets,Bomber,Nylon,Olive,XXL,Spring-Summer,2023-11-20,3889,Active
+JACKET-208,Jacket Bomber 208,Jackets,Windcheater,Wool,Grey,S,Spring-Summer,2025-08-11,2129,Discontinued
+JACKET-209,Jacket Parka 209,Jackets,Bomber,Polyester,Beige,XL,All-Season,2026-03-09,3229,Active
+JACKET-210,Jacket Windcheater 210,Jackets,Denim Jacket,Polyester,Grey,L,Spring-Summer,2026-03-30,3969,Active
+HOODIE-101,Hoodie Zip-Up 101,Hoodies,Zip-Up,Fleece,Pink,XXL,Monsoon,2024-02-12,1119,Active
+HOODIE-102,Hoodie Zip-Up 102,Hoodies,Pullover,Cotton Blend,Black,XXL,All-Season,2024-02-26,1819,Active
+HOODIE-103,Hoodie Pullover 103,Hoodies,Pullover,Fleece,Blue,L,Autumn-Winter,2026-02-16,1809,Discontinued
+HOODIE-104,Hoodie Pullover 104,Hoodies,Oversized,Cotton Blend,Grey,XL,Spring-Summer,2025-07-07,1699,Active
+HOODIE-105,Hoodie Oversized 105,Hoodies,Pullover,Cotton Blend,Navy,XXL,Spring-Summer,2023-12-11,1119,Active
+HOODIE-106,Hoodie Oversized 106,Hoodies,Zip-Up,Fleece,Navy,XXL,Spring-Summer,2023-11-06,1869,Active
+HOODIE-107,Hoodie Zip-Up 107,Hoodies,Oversized,Cotton Blend,Red,XXL,All-Season,2023-08-28,1689,Active
+HOODIE-108,Hoodie Pullover 108,Hoodies,Zip-Up,Fleece,Black,XXL,Monsoon,2023-11-20,1039,Active
+HOODIE-109,Hoodie Pullover 109,Hoodies,Oversized,Cotton Blend,Pink,XL,Autumn-Winter,2023-10-16,1079,Discontinued
+HOODIE-110,Hoodie Zip-Up 110,Hoodies,Oversized,Fleece,Black,S,Spring-Summer,2026-01-05,1269,Active
+SKIRT-101,Skirt Mini 101,Skirts,Pleated,Corduroy,White,L,Monsoon,2024-04-15,879,End_of_Season
+SKIRT-102,Skirt Mini 102,Skirts,Midi,Polyester,Beige,S,All-Season,2024-02-12,1389,Active
+SKIRT-103,Skirt Pleated 103,Skirts,Mini,Polyester,Black,XXL,Spring-Summer,2024-04-22,809,Active
+SKIRT-104,Skirt Mini 104,Skirts,Mini,Polyester,Red,L,Autumn-Winter,2025-11-03,1559,Active
+SKIRT-105,Skirt Midi 105,Skirts,Pleated,Polyester,Black,L,Spring-Summer,2024-04-22,1469,Active
+SKIRT-106,Skirt Pleated 106,Skirts,Mini,Corduroy,Pink,M,Autumn-Winter,2025-08-04,1649,Active
+SKIRT-107,Skirt Midi 107,Skirts,Pleated,Corduroy,Maroon,S,Spring-Summer,2024-01-15,1579,Active
+SKIRT-108,Skirt Pleated 108,Skirts,Pleated,Polyester,Blue,XL,All-Season,2023-12-25,1189,Active
+SKIRT-109,Skirt Midi 109,Skirts,Mini,Corduroy,Maroon,S,All-Season,2024-01-01,1749,Active
+SKIRT-110,Skirt Midi 110,Skirts,Pleated,Polyester,Grey,XXL,All-Season,2024-01-29,1009,Active
+TROUSER-101,Trouser Cargo 101,Trousers,Cargo,Cotton Blend,Maroon,L,Spring-Summer,2024-04-01,1409,End_of_Season
+TROUSER-102,Trouser Cargo 102,Trousers,Formal Trouser,Cotton Blend,White,XXL,Spring-Summer,2024-03-25,1409,Active
+TROUSER-103,Trouser Chino 103,Trousers,Cargo,Linen,Black,XXL,Autumn-Winter,2023-09-04,1149,Active
+TROUSER-104,Trouser Chino 104,Trousers,Chino,Linen,Maroon,S,Monsoon,2024-01-01,1329,End_of_Season
+TROUSER-105,Trouser Cargo 105,Trousers,Cargo,Cotton Blend,Grey,M,All-Season,2024-04-15,1899,Active
+TROUSER-106,Trouser Cargo 106,Trousers,Cargo,Cotton Blend,Beige,L,Autumn-Winter,2023-08-28,1479,Active
+TROUSER-107,Trouser Chino 107,Trousers,Formal Trouser,Linen,Pink,S,All-Season,2023-11-06,2069,Active
+TROUSER-108,Trouser Cargo 108,Trousers,Formal Trouser,Cotton Blend,White,XL,Autumn-Winter,2024-03-04,1699,Active
+TROUSER-109,Trouser Chino 109,Trousers,Formal Trouser,Cotton Blend,Blue,XL,Autumn-Winter,2024-03-18,1729,Active
+TROUSER-110,Trouser Chino 110,Trousers,Cargo,Linen,Blue,XL,All-Season,2023-10-02,1209,End_of_Season

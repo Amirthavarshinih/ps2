@@ -1,0 +1,103 @@
+
+DATASET: Sales_History
+----------------------
+rows=31462, columns=8
+columns: ['Record_ID', 'SKU_ID', 'Week_Start_Date', 'DC_ID', 'Units_Sold', 'Unit_Price', 'Revenue', 'Sell_Through_Rate']
+dtypes:
+  - Record_ID: str
+  - SKU_ID: str
+  - Week_Start_Date: str
+  - DC_ID: str
+  - Units_Sold: int64
+  - Unit_Price: float64
+  - Revenue: float64
+  - Sell_Through_Rate: float64
+missing values per column:
+  (none)
+fully duplicate rows: 0
+
+DATASET: SKU_Master
+-------------------
+rows=84, columns=11
+columns: ['SKU_ID', 'Style_Name', 'Category', 'Sub_Category', 'Fabric_Type', 'Color', 'Size', 'Season', 'Launch_Date', 'Base_Price', 'Status']
+dtypes:
+  - SKU_ID: str
+  - Style_Name: str
+  - Category: str
+  - Sub_Category: str
+  - Fabric_Type: str
+  - Color: str
+  - Size: str
+  - Season: str
+  - Launch_Date: str
+  - Base_Price: int64
+  - Status: str
+missing values per column:
+  (none)
+fully duplicate rows: 0
+
+DATASET: DC_Master
+------------------
+rows=300, columns=9
+columns: ['DC_Record_ID', 'DC_ID', 'DC_Name', 'SKU_ID', 'Primary_Plant_ID', 'Reorder_Point_Units', 'Safety_Stock_Units', 'Service_Level_Target', 'Lead_Time_Days']
+dtypes:
+  - DC_Record_ID: str
+  - DC_ID: str
+  - DC_Name: str
+  - SKU_ID: str
+  - Primary_Plant_ID: str
+  - Reorder_Point_Units: int64
+  - Safety_Stock_Units: int64
+  - Service_Level_Target: float64
+  - Lead_Time_Days: int64
+missing values per column:
+  (none)
+fully duplicate rows: 0
+
+SALES_HISTORY VALIDATION
+------------------------
+duplicate (SKU_ID, DC_ID, Week_Start_Date) keys: 0
+unique SKU_ID: 84
+unique DC_ID: 5
+unparseable Week_Start_Date values: 0
+date range: 2023-08-21 00:00:00 to 2026-08-03 00:00:00
+Week_Start_Date values that are not a Monday: 0
+negative Units_Sold: 0
+zero Units_Sold: 0
+Units_Sold distribution:
+count    31462.000000
+mean        75.380745
+std         62.509222
+min          1.000000
+25%         40.000000
+50%         62.000000
+75%         90.000000
+max        785.000000
+Name: Units_Sold, dtype: float64
+negative Unit_Price: 0
+Sell_Through_Rate outside [0,1]: 0
+Revenue inconsistent with Units_Sold*Unit_Price (tol=1.0): 0
+
+SKU_MASTER VALIDATION
+---------------------
+duplicate SKU_ID: 0
+unparseable Launch_Date: 0
+negative Base_Price: 0
+Status value counts:
+Status
+Active           68
+End_of_Season     9
+Discontinued      7
+Name: count, dtype: int64
+
+DC_MASTER VALIDATION
+--------------------
+duplicate (DC_ID, SKU_ID): 0
+Service_Level_Target outside [0,1]: 0
+negative Lead_Time_Days: 0
+
+REFERENTIAL INTEGRITY
+---------------------
+Sales SKU_IDs missing from SKU_Master: 0 []
+Sales DC_IDs missing from DC_Master: 0 []
+Sales (SKU_ID, DC_ID) combos with no DC_Master attribute row: 0

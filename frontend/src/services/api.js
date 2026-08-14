@@ -15,9 +15,9 @@ export const fetchHealth = async () => {
   }
 };
 
-export const fetchModuleData = async (endpoint) => {
+export const fetchModuleData = async (endpoint, params = {}) => {
   try {
-    const response = await axios.get(`${API_BASE}/${endpoint}`);
+    const response = await axios.get(`${API_BASE}/${endpoint}`, { params });
     return response.data;
   } catch (error) {
     console.error(`Error fetching /api/${endpoint}:`, error);
@@ -25,6 +25,26 @@ export const fetchModuleData = async (endpoint) => {
       success: false,
       message: error.response?.data?.message || `Failed to fetch data for /api/${endpoint}`,
       data: null
+    };
+  }
+};
+
+export const fetchForecastSummary = async () => {
+  return fetchModuleData('forecasts/summary');
+};
+
+export const fetchForecastById = async (id) => {
+  return fetchModuleData(`forecasts/${id}`);
+};
+
+export const triggerForecastIngestion = async () => {
+  try {
+    const response = await axios.post(`${API_BASE}/forecasts/ingest`);
+    return response.data;
+  } catch (error) {
+    return {
+      success: false,
+      message: error.response?.data?.message || 'Ingestion request failed'
     };
   }
 };

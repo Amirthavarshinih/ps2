@@ -1,0 +1,2 @@
+Model,MAE,RMSE,MAPE,MAPE_zero_actual_excluded,sMAPE,prediction_coverage_pct,n_rows,n_predicted
+XGBoost,13.60107502079205,23.64004305461378,22.70110249831525,0,18.943475121211883,100.0,5868,5868

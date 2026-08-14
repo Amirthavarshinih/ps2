@@ -1,0 +1,62 @@
+{
+  "status": "FAILED",
+  "reason": "xgboost not installed",
+  "baselines_computed": true,
+  "split_boundaries": {
+    "train_start": "2023-11-13 00:00:00",
+    "train_end": "2025-10-06 00:00:00",
+    "val_start": "2025-10-13 00:00:00",
+    "val_end": "2026-03-02 00:00:00",
+    "test_start": "2026-03-09 00:00:00",
+    "test_end": "2026-08-03 00:00:00",
+    "n_train_weeks": 100,
+    "n_val_weeks": 21,
+    "n_test_weeks": 22
+  },
+  "feature_columns": [
+    "Base_Price",
+    "Reorder_Point_Units",
+    "Safety_Stock_Units",
+    "Service_Level_Target",
+    "Lead_Time_Days",
+    "Month",
+    "Week",
+    "Week_Of_Year",
+    "Quarter",
+    "Product_Age_Days",
+    "Weeks_Since_Launch",
+    "Lag_1",
+    "Lag_2",
+    "Lag_3",
+    "Lag_4",
+    "RollingMean_4w",
+    "RollingMean_8w",
+    "RollingMean_12w",
+    "Recent_Growth",
+    "Demand_Change",
+    "Price_Lag_1",
+    "Price_Change",
+    "Sell_Through_Lag_1",
+    "SKU_ID",
+    "DC_ID",
+    "Category",
+    "Sub_Category",
+    "Fabric_Type",
+    "Color",
+    "Size",
+    "Season",
+    "Status",
+    "DC_Name",
+    "Primary_Plant_ID"
+  ],
+  "feature_drop_report": {
+    "rows_before_history_filter": 31462,
+    "rows_dropped_insufficient_history": 3469,
+    "rows_after_history_filter": 27993
+  },
+  "row_removals_during_cleaning": {
+    "sales_history": {},
+    "sku_master": {},
+    "dc_master": {}
+  }
+}
